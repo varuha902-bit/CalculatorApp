@@ -3,10 +3,10 @@ using System.Data;
 using System.Drawing;
 using System.Globalization;
 using System.Windows.Forms;
-
+//
 namespace CalculatorApp
 {
-    public partial class Form1 : Form
+    public partial class MainForm : Form
     {
         private TabControl tabControl;
         private TextBox historyLine;
@@ -18,7 +18,7 @@ namespace CalculatorApp
         private bool isNewNumber = true;
         private bool hasError = false;
 
-        public Form1()
+        public MainForm()
         {
             SetupUI();
             this.KeyPreview = true;
